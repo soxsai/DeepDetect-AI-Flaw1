@@ -152,16 +152,3 @@ In a second terminal run the automated checks:
 
 ---
 
-## 6. Exploit demonstration
-
-Describe the live demo here: what was uploaded to `vulnerable.py` in the isolated lab, what happened, and how the same attempt was blocked by `secure.py`.
-
----
-
-## 7. References
-
-- OWASP Top 10 2021, A08 Software and Data Integrity Failures
-- CWE-502: Deserialization of Untrusted Data
-- CWE-434: Unrestricted Upload of File with Dangerous Type
-- Python documentation: `pickle` module security warning
-- safetensors documentation
